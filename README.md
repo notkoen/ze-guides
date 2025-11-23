@@ -5,7 +5,7 @@ The goal of this repository is to store guides for the zombie escape gamemode. B
 
 ## How to Contribute
 
-Any and all contributions are welcome. Guides can be sent to me on Discord (*notkoen*) or be submitted as pull requests.
+Any and all contributions are welcome. Guides can be sent to me on Discord or be submitted as pull requests.
 
 ## Repository Formatting
 
@@ -22,8 +22,6 @@ Below is a general file structure for the repository. If a guide uses any images
 │   │   └── [image-name].jpg
 │   ├── css.md
 │   ├── cs2.md
-│   ├── csgo.md
-│   ├── gmod.md
 │   └── servers.md
 ├── configs
 │   ├── entwatch.md
@@ -38,3 +36,9 @@ Below is a general file structure for the repository. If a guide uses any images
 │   └── links.md
 └── README.md
 ```
+
+## Contact Information
+
+You can contact me via the methods below:
+- Discord: `notkoen`
+- Steam: [koen](https://steamcommunity.com/profiles/76561198190108077)
